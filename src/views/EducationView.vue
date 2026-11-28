@@ -130,9 +130,18 @@ const education = ref([
         category: 'Dance',
         icon: 'fa-music',
     },
+    {
+        id: 15,
+        course: 'Music Theory',
+        type: 'Diploma',
+        school: 'Alison',
+        duration: 'Sept. 2026',
+        category: 'Music',
+        icon: 'fa-music',
+    },
 ]);
 
-const categories = ['All', 'Business', 'Dance', 'Fashion Design', 'Nursing', 'Others', 'Software Development', 'Workshop', 'Writing'];
+const categories = ['All', 'Business', 'Dance', 'Fashion Design', 'Music', 'Nursing', 'Others', 'Software Development', 'Workshop', 'Writing'];
 const selectedCategory = ref('All');
 
 const filteredEdu = computed(() => {

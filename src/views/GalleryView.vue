@@ -7,7 +7,7 @@ const searchQuery = ref('');
 const activePhoto = ref(null);
 const categoriesTab = ref(false)
 
-//148
+//236
 const photos = ref([
     {
         id: 1,
@@ -325,700 +325,692 @@ const photos = ref([
         title: 'Traditional art'
     },
     {
-        id: 103,
+        id: 46,
         type: 'image',
         url: new URL('../assets/My Art/artwork_copyright/trad_25.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Art'],
         title: 'Cherries (sketch)'
     },
     {
-        id: 104,
+        id: 47,
         type: 'image',
         url: new URL('../assets/My Art/artwork_copyright/trad_26.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Art'],
         title: 'Cherries'
     },
     {
-        id: 105,
+        id: 48,
         type: 'image',
         url: new URL('../assets/My Art/artwork_copyright/trad_26.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Art'],
         title: 'Basket of Fruits'
     },
     {
-        id: 106,
+        id: 49,
         type: 'image',
         url: new URL('../assets/My Art/artwork_copyright/trad_27.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Art'],
         title: 'Basket of Fruits'
     },
     {
-        id: 107,
+        id: 50,
         type: 'image',
         url: new URL('../assets/My Art/artwork_copyright/trad_28.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Art'],
         title: 'Basket of Fruits'
     },
     {
-        id: 148,
+        id: 51,
         type: 'image',
         url: new URL('../assets/My Art/artwork_copyright/amulet_of_avalor.webp', import.meta.url).href,
         categories: ['Digital Art', 'Art'],
         title: 'Amulet of Avalor'
     },
-
-    // MY PICTURES
-
-    {
-        id: 46,
-        type: 'image',
-        url: new URL('../assets/My pictures/2.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2024)'
-    },
-    {
-        id: 47,
-        type: 'image',
-        url: new URL('../assets/My pictures/3.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2024)'
-    },
-    {
-        id: 48,
-        type: 'image',
-        url: new URL('../assets/My pictures/8.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2024)'
-    },
-    {
-        id: 49,
-        type: 'image',
-        url: new URL('../assets/My pictures/9.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2024)'
-    },
-    {
-        id: 50,
-        type: 'image',
-        url: new URL('../assets/My pictures/10.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2024)'
-    },
-    {
-        id: 51,
-        type: 'image',
-        url: new URL('../assets/My pictures/11.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2024)'
-    },
     {
         id: 52,
         type: 'image',
-        url: new URL('../assets/My pictures/12.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2024)'
+        url: new URL('../assets/My Art/artwork_copyright/sculpture_1_digital.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Art'],
+        title: 'Sculpture'
     },
     {
         id: 53,
         type: 'image',
-        url: new URL('../assets/My pictures/13.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2025)'
+        url: new URL('../assets/My Art/artwork_copyright/The_guardians_portal.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Art'],
+        title: "The Guardian's Portal"
     },
     {
         id: 54,
         type: 'image',
-        url: new URL('../assets/My pictures/14.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2025)'
+        url: new URL('../assets/My Art/artwork_copyright/The_guardians_portal_cropped_1.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Art'],
+        title: "The Guardian's Portal cropped"
     },
     {
         id: 55,
         type: 'image',
-        url: new URL('../assets/My pictures/15.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2025)'
+        url: new URL('../assets/My Art/artwork_copyright/The_guardians_portal_cropped_2.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Art'],
+        title: "The Guardian's Portal cropped"
+    },
+    {
+        id: 55,
+        type: 'image',
+        url: new URL('../assets/My Art/artwork_copyright/The_guardians_portal_cropped_3.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Art'],
+        title: "The Guardian's Portal cropped"
     },
     {
         id: 56,
         type: 'image',
-        url: new URL('../assets/My pictures/16.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2025)'
+        url: new URL('../assets/My Art/artwork_copyright/The_guardians_portal_cropped_4.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Art'],
+        title: "The Guardian's Portal cropped"
     },
     {
         id: 57,
         type: 'image',
-        url: new URL('../assets/My pictures/17.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2025)'
+        url: new URL('../assets/My Art/artwork_copyright/trad_32.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Lamp"
     },
-    /*{
+    {
         id: 58,
         type: 'image',
-        url: new URL('../assets/My pictures/18.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2025)'
-    },*/
+        url: new URL('../assets/My Art/artwork_copyright/trad_34.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Pawn and Lamp"
+    },
     {
         id: 59,
         type: 'image',
-        url: new URL('../assets/My pictures/19.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2025)'
+        url: new URL('../assets/My Art/artwork_copyright/trad_35.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Shapes"
     },
     {
         id: 60,
         type: 'image',
-        url: new URL('../assets/My pictures/20.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2025)'
+        url: new URL('../assets/My Art/artwork_copyright/trad_43.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Lady"
     },
     {
         id: 61,
         type: 'image',
-        url: new URL('../assets/My pictures/21.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2025)'
+        url: new URL('../assets/My Art/artwork_copyright/trad_44.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Lady"
     },
     {
         id: 62,
         type: 'image',
-        url: new URL('../assets/My pictures/22.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2025)'
+        url: new URL('../assets/My Art/artwork_copyright/trad_45.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "A lady and a man"
     },
     {
         id: 63,
         type: 'image',
-        url: new URL('../assets/My pictures/23.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2025)'
+        url: new URL('../assets/My Art/artwork_copyright/trad_46.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Side profile of a man"
     },
     {
         id: 64,
         type: 'image',
-        url: new URL('../assets/My pictures/24.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture'
+        url: new URL('../assets/My Art/artwork_copyright/trad_49.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Hooded figure, lady, bag and flower"
     },
     {
         id: 65,
         type: 'image',
-        url: new URL('../assets/My pictures/25.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture'
+        url: new URL('../assets/My Art/artwork_copyright/trad_50.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Hooded figure"
     },
     {
         id: 66,
         type: 'image',
-        url: new URL('../assets/My pictures/26.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture'
+        url: new URL('../assets/My Art/artwork_copyright/trad_51.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Lady with Camera"
     },
     {
         id: 67,
         type: 'image',
-        url: new URL('../assets/My pictures/27.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture'
+        url: new URL('../assets/My Art/artwork_copyright/trad_52.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Lady with Camera's dress"
     },
     {
         id: 68,
         type: 'image',
-        url: new URL('../assets/My pictures/28.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture'
+        url: new URL('../assets/My Art/artwork_copyright/trad_53.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Bag"
     },
     {
         id: 69,
         type: 'image',
-        url: new URL('../assets/My pictures/29.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture'
+        url: new URL('../assets/My Art/artwork_copyright/trad_54.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Bag and Dress"
     },
     {
         id: 70,
         type: 'image',
-        url: new URL('../assets/My pictures/30.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture'
+        url: new URL('../assets/My Art/artwork_copyright/trad_55.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Hooded figure and lady with camera (cropped)"
     },
     {
         id: 71,
         type: 'image',
-        url: new URL('../assets/My pictures/31.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture'
+        url: new URL('../assets/My Art/artwork_copyright/trad_57.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Lady"
     },
     {
         id: 72,
         type: 'image',
-        url: new URL('../assets/My pictures/32.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture'
+        url: new URL('../assets/My Art/artwork_copyright/trad_58.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Collection"
     },
-
     {
         id: 73,
         type: 'image',
-        url: new URL('../assets/My pictures/33.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture'
+        url: new URL('../assets/My Art/artwork_copyright/trad_59.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Nose"
     },
     {
         id: 74,
         type: 'image',
-        url: new URL('../assets/My pictures/34.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture'
+        url: new URL('../assets/My Art/artwork_copyright/trad_60.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Man"
     },
     {
         id: 75,
         type: 'image',
-        url: new URL('../assets/My pictures/35.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture'
+        url: new URL('../assets/My Art/artwork_copyright/trad_61.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Woman"
     },
     {
         id: 76,
         type: 'image',
-        url: new URL('../assets/My pictures/36.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture'
+        url: new URL('../assets/My Art/artwork_copyright/trad_62.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Woman"
     },
     {
         id: 77,
         type: 'image',
-        url: new URL('../assets/My pictures/37.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture'
+        url: new URL('../assets/My Art/artwork_copyright/trad_63.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Woman"
     },
     {
         id: 78,
         type: 'image',
-        url: new URL('../assets/My pictures/38.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture'
+        url: new URL('../assets/My Art/artwork_copyright/trad_64.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Man"
     },
+    {
+        id: 79,
+        type: 'image',
+        url: new URL('../assets/My Art/artwork_copyright/trad_65.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Woman"
+    },
+    {
+        id: 80,
+        type: 'image',
+        url: new URL('../assets/My Art/artwork_copyright/trad_66.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Scenery (Mountains & Water)"
+    },
+    {
+        id: 81,
+        type: 'image',
+        url: new URL('../assets/My Art/artwork_copyright/trad_68.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Scenery (Mountains & Water) - cropped"
+    },
+    {
+        id: 82,
+        type: 'image',
+        url: new URL('../assets/My Art/artwork_copyright/trad_69.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Scenery (Mountains & Water) - cropped"
+    },
+    {
+        id: 83,
+        type: 'image',
+        url: new URL('../assets/My Art/artwork_copyright/trad_70.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Scenery (Mountains & Water) - cropped"
+    },
+    {
+        id: 84,
+        type: 'image',
+        url: new URL('../assets/My Art/artwork_copyright/trad_72.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "The Moon"
+    },
+    {
+        id: 85,
+        type: 'image',
+        url: new URL('../assets/My Art/artwork_copyright/trad_80.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Still life (Jar & Fruits)"
+    },
+    {
+        id: 86,
+        type: 'image',
+        url: new URL('../assets/My Art/artwork_copyright/trad_81.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Still life (Jar & Fruits) - cropped"
+    },
+    {
+        id: 87,
+        type: 'image',
+        url: new URL('../assets/My Art/artwork_copyright/trad_85.webp', import.meta.url).href,
+        categories: ['Traditional Art', 'Art'],
+        title: "Sketches"
+    },
+
+    // MY PICTURES
+
+    /*{
+        id: 88,
+        type: 'image',
+        url: new URL('../assets/My pictures/2025_1.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'Korean Film Festival (2025)'
+    },
+    {
+        id: 89,
+        type: 'image',
+        url: new URL('../assets/My pictures/2025_2.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My Picture (2025)'
+    },
+    {
+        id: 90,
+        type: 'image',
+        url: new URL('../assets/My pictures/2025_3.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My Picture (2025)'
+    },*/
+    {
+        id: 91,
+        type: 'image',
+        url: new URL('../assets/My pictures/2025_4.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2025)'
+    },
+    /*{
+        id: 92,
+        type: 'image',
+        url: new URL('../assets/My pictures/2025_5.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2025)'
+    },
+    {
+        id: 93,
+        type: 'image',
+        url: new URL('../assets/My pictures/2025_6.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2025)'
+    },
+    {
+        id: 94,
+        type: 'image',
+        url: new URL('../assets/My pictures/2025_7.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2025)'
+    },*/
+    {
+        id: 95,
+        type: 'image',
+        url: new URL('../assets/My pictures/2025_8.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2025)'
+    },
+    {
+        id: 96,
+        type: 'image',
+        url: new URL('../assets/My pictures/2025_9.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2025)'
+    },
+    /*{
+        id: 97,
+        type: 'image',
+        url: new URL('../assets/My pictures/2025_10.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2025)'
+    },*/
+    {
+        id: 98,
+        type: 'image',
+        url: new URL('../assets/My pictures/2026_1.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2026)'
+    },
+    {
+        id: 99,
+        type: 'image',
+        url: new URL('../assets/My pictures/2026_2.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2026)'
+    },
+    {
+        id: 100,
+        type: 'image',
+        url: new URL('../assets/My pictures/2026_3.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2026)'
+    },
+    /*{
+        id: 101,
+        type: 'image',
+        url: new URL('../assets/My pictures/2026_4.jpeg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2026)'
+    },
+    {
+        id: 102,
+        type: 'image',
+        url: new URL('../assets/My pictures/2026_5.jpeg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2026)'
+    },*/
+    {
+        id: 103,
+        type: 'image',
+        url: new URL('../assets/My pictures/2026_6.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2026)'
+    },
+    {
+        id: 104,
+        type: 'image',
+        url: new URL('../assets/My pictures/2026_7.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2026)'
+    },
+    /*{
+        id: 105,
+        type: 'image',
+        url: new URL('../assets/My pictures/2026_8.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2026)'
+    },*/
+    {
+        id: 106,
+        type: 'image',
+        url: new URL('../assets/My pictures/2026_9.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2026)'
+    },
+    /*{
+        id: 107,
+        type: 'image',
+        url: new URL('../assets/My pictures/2026_10.jpg', import.meta.url).href,
+        categories: 'Me',
+        title: 'My picture (2026)'
+    },*/
     {
         id: 108,
         type: 'image',
-        url: new URL('../assets/My pictures/39.webp', import.meta.url).href,
+        url: new URL('../assets/My pictures/2026_11.jpg', import.meta.url).href,
         categories: 'Me',
-        title: 'My Picture (2026)'
+        title: 'My picture (2026)'
     },
     {
         id: 109,
         type: 'image',
-        url: new URL('../assets/My pictures/40.webp', import.meta.url).href,
+        url: new URL('../assets/My pictures/2026_12.jpg', import.meta.url).href,
         categories: 'Me',
-        title: 'My Picture (2026)'
+        title: 'My picture (2026)'
     },
-    {
+    /*{
         id: 110,
         type: 'image',
-        url: new URL('../assets/My pictures/41.webp', import.meta.url).href,
+        url: new URL('../assets/My pictures/2026_13.jpg', import.meta.url).href,
         categories: 'Me',
-        title: 'My Picture (2026)'
-    },
+        title: 'My picture (2026)'
+    },*/
     {
         id: 111,
         type: 'image',
-        url: new URL('../assets/My pictures/42.webp', import.meta.url).href,
+        url: new URL('../assets/My pictures/2026_14.jpg', import.meta.url).href,
         categories: 'Me',
-        title: 'My Picture (2026)'
+        title: 'My picture (2026)'
     },
-    {
+    /*{
         id: 112,
         type: 'image',
-        url: new URL('../assets/My pictures/43.webp', import.meta.url).href,
+        url: new URL('../assets/My pictures/2026_15.jpg', import.meta.url).href,
         categories: 'Me',
-        title: 'My Picture (2026)'
-    },
+        title: 'My picture (2026)'
+    },*/
     /*{
         id: 113,
         type: 'image',
-        url: new URL('../assets/My pictures/44.webp', import.meta.url).href,
+        url: new URL('../assets/My pictures/2026_16.jpg', import.meta.url).href,
         categories: 'Me',
-        title: 'My Picture (2026)'
-    },
+        title: 'My picture (2026)'
+    },*/
     {
         id: 114,
         type: 'image',
-        url: new URL('../assets/My pictures/45.webp', import.meta.url).href,
+        url: new URL('../assets/My pictures/2026_17.jpg', import.meta.url).href,
         categories: 'Me',
-        title: 'My Picture (2026)'
+        title: 'My picture (2026)'
     },
     {
         id: 115,
         type: 'image',
-        url: new URL('../assets/My pictures/46.webp', import.meta.url).href,
+        url: new URL('../assets/My pictures/2026_18.jpg', import.meta.url).href,
         categories: 'Me',
-        title: 'My Picture (2026)'
+        title: 'My picture (2026)'
     },
     {
         id: 116,
         type: 'image',
-        url: new URL('../assets/My pictures/47.webp', import.meta.url).href,
+        url: new URL('../assets/My pictures/2026_19.jpg', import.meta.url).href,
         categories: 'Me',
-        title: 'My Picture (2026)'
+        title: 'My picture (2026)'
     },
     {
         id: 117,
         type: 'image',
-        url: new URL('../assets/My pictures/48.webp', import.meta.url).href,
+        url: new URL('../assets/My pictures/2026_20.jpg', import.meta.url).href,
         categories: 'Me',
-        title: 'My Picture (2026)'
+        title: 'My picture (2026)'
     },
     {
         id: 118,
         type: 'image',
-        url: new URL('../assets/My pictures/49.webp', import.meta.url).href,
+        url: new URL('../assets/My pictures/2026_21.jpg', import.meta.url).href,
         categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 119,
-        type: 'image',
-        url: new URL('../assets/My pictures/50.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 120,
-        type: 'image',
-        url: new URL('../assets/My pictures/51.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 121,
-        type: 'image',
-        url: new URL('../assets/My pictures/52.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 122,
-        type: 'image',
-        url: new URL('../assets/My pictures/53.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 123,
-        type: 'image',
-        url: new URL('../assets/My pictures/54.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 124,
-        type: 'image',
-        url: new URL('../assets/My pictures/55.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 125,
-        type: 'image',
-        url: new URL('../assets/My pictures/56.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 126,
-        type: 'image',
-        url: new URL('../assets/My pictures/57.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 127,
-        type: 'image',
-        url: new URL('../assets/My pictures/58.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 128,
-        type: 'image',
-        url: new URL('../assets/My pictures/59.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },*/
-    {
-        id: 129,
-        type: 'image',
-        url: new URL('../assets/My pictures/60.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 130,
-        type: 'image',
-        url: new URL('../assets/My pictures/61.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 131,
-        type: 'image',
-        url: new URL('../assets/My pictures/62.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 132,
-        type: 'image',
-        url: new URL('../assets/My pictures/63.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 133,
-        type: 'image',
-        url: new URL('../assets/My pictures/64.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 134,
-        type: 'image',
-        url: new URL('../assets/My pictures/65.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 135,
-        type: 'image',
-        url: new URL('../assets/My pictures/66.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 136,
-        type: 'image',
-        url: new URL('../assets/My pictures/67.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 137,
-        type: 'image',
-        url: new URL('../assets/My pictures/68.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 138,
-        type: 'image',
-        url: new URL('../assets/My pictures/69.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 139,
-        type: 'image',
-        url: new URL('../assets/My pictures/70.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 140,
-        type: 'image',
-        url: new URL('../assets/My pictures/71.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 141,
-        type: 'image',
-        url: new URL('../assets/My pictures/72.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 142,
-        type: 'image',
-        url: new URL('../assets/My pictures/73.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
-    },
-    {
-        id: 143,
-        type: 'image',
-        url: new URL('../assets/My pictures/74.webp', import.meta.url).href,
-        categories: 'Me',
-        title: 'My Picture (2026)'
+        title: 'My picture (2026)'
     },
 
     // PODCAST
 
     {
-        id: 79,
+        id: 119,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/undiscussed_with_nabila.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila'
     },
     {
-        id: 80,
+        id: 120,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_card_playing.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila playing card'
     },
     {
-        id: 81,
+        id: 121,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/undiscussed_with_nabila.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila'
     },
     {
-        id: 82,
+        id: 122,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_card1.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Card'
     },
     {
-        id: 83,
+        id: 123,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep1.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 1'
     },
     {
-        id: 84,
+        id: 124,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep2.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 2'
     },
     {
-        id: 85,
+        id: 125,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep3.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 2'
     },
     {
-        id: 86,
+        id: 126,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep3.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 3'
     },
     {
-        id: 87,
+        id: 127,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep4.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 4'
     },
     {
-        id: 88,
+        id: 128,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep5.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 5'
     },
     {
-        id: 89,
+        id: 129,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep6.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 6'
     },
     {
-        id: 90,
+        id: 130,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep7.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 7'
     },
     {
-        id: 91,
+        id: 131,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep8.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 8'
     },
     {
-        id: 92,
+        id: 132,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep9.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 9'
     },
     {
-        id: 93,
+        id: 133,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep10.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 10'
     },
     {
-        id: 94,
+        id: 134,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep11.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 11'
     },
     {
-        id: 95,
+        id: 135,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep12.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 12'
     },
     {
-        id: 96,
+        id: 136,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep13.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 13'
     },
     {
-        id: 97,
+        id: 137,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep14.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 14'
     },
     {
-        id: 98,
+        id: 138,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep15.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 15'
     },
     {
-        id: 99,
+        id: 139,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep16.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 16'
     },
     {
-        id: 100,
+        id: 140,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep17.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 17'
     },
     {
-        id: 101,
+        id: 141,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep18.webp', import.meta.url).href,
         categories: 'Podcast',
         title: 'Undiscussed With Nabila Episode 18'
     },
     {
-        id: 102,
+        id: 142,
         type: 'image',
         url: new URL('../assets/Undiscussed With Nabila/uwn_ep19.webp', import.meta.url).href,
         categories: 'Podcast',
@@ -1027,24 +1019,663 @@ const photos = ref([
 
     //MY POEMS
     {
-        id: 144,
+        id: 143,
         type: 'image',
-        url: new URL('../assets/My poems/poem_1.webp', import.meta.url).href,
+        url: new URL('../assets/My poems/1_the_veil_sought.webp', import.meta.url).href,
         categories: 'Poems',
         title: 'The veil sought'
     },
     {
-        id: 145,
+        id: 144,
         type: 'image',
-        url: new URL('../assets/My poems/poem_2.webp', import.meta.url).href,
+        url: new URL('../assets/My poems/2_parallel_forces_within.webp', import.meta.url).href,
         categories: 'Poems',
         title: 'Parallel Forces Within'
     },
     {
+        id: 145,
+        type: 'image',
+        url: new URL('../assets/My poems/3_acceptance.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Acceptance'
+    },
+    {
+        id: 146,
+        type: 'image',
+        url: new URL('../assets/My poems/4_hope.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Hope'
+    },
+    {
         id: 147,
+        type: 'image',
+        url: new URL('../assets/My poems/5_amnesia.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Amnesia'
+    },
+    {
+        id: 148,
+        type: 'image',
+        url: new URL('../assets/My poems/6_know_thy_self.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Know Thy Self'
+    },
+    {
+        id: 149,
+        type: 'image',
+        url: new URL('../assets/My poems/7_hidden_within.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Hidden Within'
+    },
+    {
+        id: 150,
+        type: 'image',
+        url: new URL('../assets/My poems/8_be_still_and_know.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Be Still and Know'
+    },
+    {
+        id: 151,
+        type: 'image',
+        url: new URL('../assets/My poems/9_gloomy_sun.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Gloomy Sun'
+    },
+    {
+        id: 152,
+        type: 'image',
+        url: new URL('../assets/My poems/10_after_all_this_time.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'After All This Time'
+    },
+    {
+        id: 153,
+        type: 'image',
+        url: new URL('../assets/My poems/11_beauty_and_danger_is_a_blissful_cooperation.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Beauty and Danger is a blissful cooperation'
+    },
+    {
+        id: 154,
+        type: 'image',
+        url: new URL('../assets/My poems/12_the_reflection_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'The reflection #1'
+    },
+    {
+        id: 155,
+        type: 'image',
+        url: new URL('../assets/My poems/12_the_reflection_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'The reflection #2'
+    },
+    {
+        id: 156,
+        type: 'image',
+        url: new URL('../assets/My poems/13_the_search_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'The search #1'
+    },
+    {
+        id: 157,
+        type: 'image',
+        url: new URL('../assets/My poems/13_the_search_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'The search #2'
+    },
+    {
+        id: 158,
+        type: 'image',
+        url: new URL('../assets/My poems/13_the_search_3.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'The search #3'
+    },
+    {
+        id: 159,
+        type: 'image',
+        url: new URL('../assets/My poems/14_trauma_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Trauma #1'
+    },
+    {
+        id: 160,
+        type: 'image',
+        url: new URL('../assets/My poems/14_trauma_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Trauma #2'
+    },
+    {
+        id: 161,
+        type: 'image',
+        url: new URL('../assets/My poems/14_trauma_3.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Trauma #3'
+    },
+    {
+        id: 162,
+        type: 'image',
+        url: new URL('../assets/My poems/14_trauma_4.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Trauma #4'
+    },
+    {
+        id: 163,
+        type: 'image',
+        url: new URL('../assets/My poems/15_threads_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Threads #1'
+    },
+    {
+        id: 164,
+        type: 'image',
+        url: new URL('../assets/My poems/15_threads_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Threads #2'
+    },
+    {
+        id: 165,
+        type: 'image',
+        url: new URL('../assets/My poems/15_threads_3.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Threads #3'
+    },
+    {
+        id: 166,
+        type: 'image',
+        url: new URL('../assets/My poems/16_non_existence_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Non-existence #1'
+    },
+    {
+        id: 167,
+        type: 'image',
+        url: new URL('../assets/My poems/16_non_existence_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Non-existence #2'
+    },
+    {
+        id: 168,
+        type: 'image',
+        url: new URL('../assets/My poems/16_non_existence_3.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Non-existence #3'
+    },
+    {
+        id: 169,
+        type: 'image',
+        url: new URL('../assets/My poems/16_non_existence_4.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Non-existence #4'
+    },
+    {
+        id: 170,
+        type: 'image',
+        url: new URL('../assets/My poems/17_a_little_thought.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'A little thought'
+    },
+    {
+        id: 171,
+        type: 'image',
+        url: new URL('../assets/My poems/18_on_this_birthday_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'On this Birthday #1'
+    },
+    {
+        id: 172,
+        type: 'image',
+        url: new URL('../assets/My poems/18_on_this_birthday_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'On this Birthday #2'
+    },
+    {
+        id: 173,
+        type: 'image',
+        url: new URL('../assets/My poems/19_i_thought_you_didnt_mean_it_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: "I thought you didn't mean it #1"
+    },
+    {
+        id: 174,
+        type: 'image',
+        url: new URL('../assets/My poems/19_i_thought_you_didnt_mean_it_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: "I thought you didn't mean it #2"
+    },
+    {
+        id: 175,
+        type: 'image',
+        url: new URL('../assets/My poems/20_another_year.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Another Year'
+    },
+    {
+        id: 176,
+        type: 'image',
+        url: new URL('../assets/My poems/21_black_on_white_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Black on White #1'
+    },
+    {
+        id: 177,
+        type: 'image',
+        url: new URL('../assets/My poems/21_black_on_white_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Black on White #2'
+    },
+    {
+        id: 178,
+        type: 'image',
+        url: new URL('../assets/My poems/22_so_far_yet_so_close_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'So far yet so close #1'
+    },
+    {
+        id: 179,
+        type: 'image',
+        url: new URL('../assets/My poems/22_so_far_yet_so_close_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'So far yet so close #2'
+    },
+    {
+        id: 180,
+        type: 'image',
+        url: new URL('../assets/My poems/23_act_of_solace.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Act of Solace'
+    },
+    {
+        id: 181,
+        type: 'image',
+        url: new URL('../assets/My poems/24_boundless_world.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Boundless World'
+    },
+    {
+        id: 182,
+        type: 'image',
+        url: new URL('../assets/My poems/25_boundless_heart.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Boundless Heart'
+    },
+    {
+        id: 183,
+        type: 'image',
+        url: new URL('../assets/My poems/26_starless_night_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Starless Night #1'
+    },
+    {
+        id: 184,
+        type: 'image',
+        url: new URL('../assets/My poems/26_starless_night_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Starless Night #2'
+    },
+    {
+        id: 185,
+        type: 'image',
+        url: new URL('../assets/My poems/27_life_just_happens_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Life just happens #1'
+    },
+    {
+        id: 186,
+        type: 'image',
+        url: new URL('../assets/My poems/27_life_just_happens_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Life just happens #2'
+    },
+    {
+        id: 187,
+        type: 'image',
+        url: new URL('../assets/My poems/28_looking_through.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Looking through'
+    },
+    {
+        id: 188,
+        type: 'image',
+        url: new URL('../assets/My poems/29_unseen_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Unseen #1'
+    },
+    {
+        id: 189,
+        type: 'image',
+        url: new URL('../assets/My poems/29_unseen_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Unseen #2'
+    },
+    {
+        id: 190,
+        type: 'image',
+        url: new URL('../assets/My poems/29_unseen_3.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Unseen #3'
+    },
+    {
+        id: 191,
+        type: 'image',
+        url: new URL('../assets/My poems/30_happiness_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Happiness #1'
+    },
+    {
+        id: 192,
+        type: 'image',
+        url: new URL('../assets/My poems/30_happiness_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Happiness #2'
+    },
+    {
+        id: 193,
+        type: 'image',
+        url: new URL('../assets/My poems/30_happiness_3.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Happiness #3'
+    },
+    {
+        id: 194,
+        type: 'image',
+        url: new URL('../assets/My poems/31_hope_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Hope #1'
+    },
+    {
+        id: 195,
+        type: 'image',
+        url: new URL('../assets/My poems/31_hope_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Hope #2'
+    },
+    {
+        id: 196,
+        type: 'image',
+        url: new URL('../assets/My poems/31_hope_3.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Hope #3'
+    },
+    {
+        id: 197,
+        type: 'image',
+        url: new URL('../assets/My poems/31_hope_4.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Hope #4'
+    },
+    {
+        id: 198,
+        type: 'image',
+        url: new URL('../assets/My poems/32_the_rain_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'The rain #1'
+    },
+    {
+        id: 199,
+        type: 'image',
+        url: new URL('../assets/My poems/32_the_rain_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'The rain #2'
+    },
+    {
+        id: 200,
+        type: 'image',
+        url: new URL('../assets/My poems/33_this_is_exhausting_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'This is exhausting #1'
+    },
+    {
+        id: 201,
+        type: 'image',
+        url: new URL('../assets/My poems/33_this_is_exhausting_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'This is exhausting #2'
+    },
+    {
+        id: 202,
+        type: 'image',
+        url: new URL('../assets/My poems/33_this_is_exhausting_3.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'This is exhausting #3'
+    },
+    {
+        id: 203,
+        type: 'image',
+        url: new URL('../assets/My poems/33_this_is_exhausting_4.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'This is exhausting #4'
+    },
+    {
+        id: 204,
+        type: 'image',
+        url: new URL('../assets/My poems/34_childhood_rage_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Childhood Rage #1'
+    },
+    {
+        id: 205,
+        type: 'image',
+        url: new URL('../assets/My poems/34_childhood_rage_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Childhood Rage #2'
+    },
+    {
+        id: 206,
+        type: 'image',
+        url: new URL('../assets/My poems/34_childhood_rage_3.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Childhood Rage #3'
+    },
+    {
+        id: 207,
+        type: 'image',
+        url: new URL('../assets/My poems/34_childhood_rage_4.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Childhood Rage #4'
+    },
+    {
+        id: 208,
+        type: 'image',
+        url: new URL('../assets/My poems/35_ethereal_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Ethereal #1'
+    },
+    {
+        id: 209,
+        type: 'image',
+        url: new URL('../assets/My poems/35_ethereal_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Ethereal #2'
+    },
+    {
+        id: 210,
+        type: 'image',
+        url: new URL('../assets/My poems/35_ethereal_3.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Ethereal #3'
+    },
+    {
+        id: 211,
+        type: 'image',
+        url: new URL('../assets/My poems/35_ethereal_4.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Ethereal #4'
+    },
+    {
+        id: 212,
+        type: 'image',
+        url: new URL('../assets/My poems/36_passion_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Passion #1'
+    },
+    {
+        id: 213,
+        type: 'image',
+        url: new URL('../assets/My poems/36_passion_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Passion #2'
+    },
+    {
+        id: 214,
+        type: 'image',
+        url: new URL('../assets/My poems/36_passion_3.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Passion #3'
+    },
+    {
+        id: 215,
+        type: 'image',
+        url: new URL('../assets/My poems/36_passion_4.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Passion #4'
+    },
+    {
+        id: 216,
+        type: 'image',
+        url: new URL('../assets/My poems/36_passion_5.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Passion #5'
+    },
+    {
+        id: 217,
+        type: 'image',
+        url: new URL('../assets/My poems/36_passion_6.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Passion #6'
+    },
+    {
+        id: 218,
+        type: 'image',
+        url: new URL('../assets/My poems/36_passion_7.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Passion #7'
+    },
+    {
+        id: 219,
+        type: 'image',
+        url: new URL('../assets/My poems/36_passion_8.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Passion #8'
+    },
+    {
+        id: 220,
+        type: 'image',
+        url: new URL('../assets/My poems/37_creation_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Creation #1'
+    },
+    {
+        id: 221,
+        type: 'image',
+        url: new URL('../assets/My poems/37_creation_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Creation #2'
+    },
+    {
+        id: 222,
+        type: 'image',
+        url: new URL('../assets/My poems/37_creation_3.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Creation #3'
+    },
+    {
+        id: 223,
+        type: 'image',
+        url: new URL('../assets/My poems/37_creation_4.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Creation #4'
+    },
+    {
+        id: 224,
+        type: 'image',
+        url: new URL('../assets/My poems/38_must_they_die_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Must they die #1'
+    },
+    {
+        id: 225,
+        type: 'image',
+        url: new URL('../assets/My poems/38_must_they_die_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Must they die #2'
+    },
+    {
+        id: 226,
+        type: 'image',
+        url: new URL('../assets/My poems/38_must_they_die_3.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Must they die #3'
+    },
+    {
+        id: 227,
+        type: 'image',
+        url: new URL('../assets/My poems/39_choices_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Choices #1'
+    },
+    {
+        id: 228,
+        type: 'image',
+        url: new URL('../assets/My poems/39_choices_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Choices #2'
+    },
+    {
+        id: 229,
+        type: 'image',
+        url: new URL('../assets/My poems/39_choices_3.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Choices #3'
+    },
+    {
+        id: 230,
+        type: 'image',
+        url: new URL('../assets/My poems/39_choices_4.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Choices #4'
+    },
+    {
+        id: 231,
+        type: 'image',
+        url: new URL('../assets/My poems/40_karma_1.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Karma #1'
+    },
+    {
+        id: 232,
+        type: 'image',
+        url: new URL('../assets/My poems/40_karma_2.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Karma #2'
+    },
+    {
+        id: 233,
+        type: 'image',
+        url: new URL('../assets/My poems/40_karma_3.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Karma #3'
+    },
+    {
+        id: 234,
+        type: 'image',
+        url: new URL('../assets/My poems/40_karma_4.webp', import.meta.url).href,
+        categories: 'Poems',
+        title: 'Karma #4'
+    },
+
+    // VIDEOS
+    {
+        id: 235,
         type: 'video',
         url: new URL('../assets/Undiscussed With Nabila/uwn_trailer.mp4', import.meta.url).href,
         categories: ['video', 'Podcast'],
+        title: 'Trailer'
+    },
+    {
+        id: 236,
+        type: 'video',
+        url: new URL('../assets/My Videos/2026_video_1.mp4', import.meta.url).href,
+        categories: ['video', 'Me'],
         title: 'video'
     },
 ]);
@@ -1198,425 +1829,6 @@ onUnmounted(() => window.removeEventListener('keydown', handleKeyDown));
             </div>
 
         </div>
-    </div>
-
-    <div id="gallery">
-        <!--<div class="box" data-item="all">
-                <img src="../assets/Images/1.webp" onclick="openModal('../assets/Images/1.webp')" alt="" class="photo">
-                <iframe width="100%" height="315" name="" src="../assets/Videos/2.mp4" title="Video Title" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loop muted></iframe>
-                <video src="../assets/Videos/2.mp4" class="photo" autoplay loop></video>
-                <iframe height="400" src="../assets/Videos/1.mp4" frameborder="0"></iframe>
-                <video src="../assets/Videos/1.mp4" autoplay loop muted></video>
-                <p class="comment">On IG</p>
-            </div>-->
-
-        <!--<div class="box">
-            <img src="../assets/My Art/artwork_copyright/silver haired lady without stars.webp"
-                alt="silver haired lady without stars" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/silver haired lady with stars.webp"
-                alt="silver haired lady with stars" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/fashionista in a museum (pink frame-black bg).webp"
-                alt="Fashionista in a museum" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/fashionista in a museum (pink frame, white bg).webp"
-                alt="Fashionista in a museum" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/brown aesthetic.webp" alt="Brown aesthetic" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/Into the illusion of the mirror.webp"
-                alt="Into the illusion of the mirror" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/Seeking through the abyss.webp" alt="Seeking through the abyss"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/Fashionista in a museum (blue frame, black bg).webp"
-                alt="Fashionista in a museum" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/fashionista in a museum (blue frame, white bg).webp"
-                alt="Fashionista in a museum" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/Fashionista in a museum (white bg).webp"
-                alt="Fashionista in a museum" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/below the ocean (1).webp" alt="Below the ocean"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/archer in the forest.webp" alt="Archer in the forest"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/below the interspace of stars and clouds.webp"
-                alt="Below the interspace of stars and clouds" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/calm ambience.webp" alt="calm ambience" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/galactic ocean of dreams.webp" alt="Galactic ocean of dreams"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/hall of mirage (border).webp" alt="Hall of mirage (border)"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/hall of mirage.webp" alt="Hall of mirage" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/the city starry sky-night.webp"
-                alt="The city's starry sky(night)" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/the city starry sky-day.webp"
-                alt="The city's starry sky (day)" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 05.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 06.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 07.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 08.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 09.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 10.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 11.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 12.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 13.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 14.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 15.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 16.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/lady in an illusion 1.webp" alt="lady in an illusion 1"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/lady in an illusion 2.webp" alt="lady in an illusion 2"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 17.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 18.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 19.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 20.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 21.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 22.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 23.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My Art/artwork_copyright/trad 24.webp" alt="Traditional art" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/2.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/3.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/8.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/9.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/10.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/11.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/12.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/13.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/14.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/15.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/16.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/17.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/19.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/20.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/21.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/22.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/23.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/25.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/27.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/28.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/29.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/30.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/32.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/33.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/34.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/35.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/36.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/37.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/My pictures/38.webp" alt="My Picture" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/undiscussed with nabila.webp" alt="Undiscussed With Nabila"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn card-playing.webp"
-                alt="Undiscussed With Nabila playing card" class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn card1.webp" alt="Undiscussed With Nabila card"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep1.webp" alt="Undiscussed With Nabila Episode 1"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep2.webp" alt="Undiscussed With Nabila Episode 2"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep3.webp" alt="Undiscussed With Nabila Episode 3"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep4.webp" alt="Undiscussed With Nabila Episode 4"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep5.webp" alt="Undiscussed With Nabila Episode 5"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep6.webp" alt="Undiscussed With Nabila Episode 6"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep7.webp" alt="Undiscussed With Nabila Episode 7"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep8.webp" alt="Undiscussed With Nabila Episode 8"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep9.webp" alt="Undiscussed With Nabila Episode 9"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep10.webp" alt="Undiscussed With Nabila Episode 10"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep11.webp" alt="Undiscussed With Nabila Episode 11"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep12.webp" alt="Undiscussed With Nabila Episode 12"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep13.webp" alt="Undiscussed With Nabila Episode 13"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep14.webp" alt="Undiscussed With Nabila Episode 14"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep15.webp" alt="Undiscussed With Nabila Episode 15"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep16.webp" alt="Undiscussed With Nabila Episode 16"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep17.webp" alt="Undiscussed With Nabila Episode 17"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep18.webp" alt="Undiscussed With Nabila Episode 18"
-                class="photo">
-        </div>
-
-        <div class="box">
-            <img src="../assets/Undiscussed With Nabila/uwn ep19.webp" alt="Undiscussed With Nabila Episode 19"
-                class="photo">
-        </div>-->
     </div>
 
 </template>

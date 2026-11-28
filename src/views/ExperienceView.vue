@@ -46,17 +46,27 @@ const experiences = ref([
     },
     {
         id: 5,
-        role: 'Python Programming Intern',
+        role: 'AI Native Python Programming Intern',
         company: 'FlexiSAF Edusoft Limited',
-        dates: 'Sept. 2026 - Present',
+        dates: 'Sept. 2026 - Dec. 2026',
         description: 'Developing scalable, secure and robust applications.',
         category: 'Software Development',
         icon: 'fa-code',
         tags: ['Python', 'API']
     },
+    {
+        id: 6,
+        role: 'Writer (Collab)',
+        company: 'Cavic Festival',
+        dates: 'Nov 2026',
+        description: 'Wrote the second and third draft of the poem for an exhibition',
+        category: 'Writing',
+        icon: 'fa-pen',
+        tags: ['Poetry', 'Writing']
+    },
 ]);
 
-const categories = ['All', 'Brand', 'Host', 'Software Development'];
+const categories = ['All', 'Brand', 'Host', 'Software Development', 'Writing'];
 const selectedCategory = ref('All');
 
 const filteredJobs = computed(() => {

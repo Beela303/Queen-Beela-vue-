@@ -7,9 +7,9 @@
             </div>
         </a>
 
-        <a href="https://beela303.hashnode.dev" target="_blank" rel="noopener noreferrer">
-            <div class="writing-div" id="writing-div-2">
-                <p>Hashnode</p>
+        <a href="https://hellopoetry.com/beela303" target="_blank" rel="noopener noreferrer">
+            <div class="writing-div" id="writing-div-5">
+                <p>Hello Poetry</p>
             </div>
         </a>
 
@@ -19,15 +19,15 @@
             </div>
         </a>
 
-        <a href="https://wattpad.com/beela303" target="_blank" rel="noopener noreferrer">
-            <div class="writing-div" id="writing-div-4">
-                <p>Wattpad</p>
+        <a href="https://beela303.hashnode.dev" target="_blank" rel="noopener noreferrer">
+            <div class="writing-div" id="writing-div-2">
+                <p>Hashnode</p>
             </div>
         </a>
 
-        <a href="https://hellopoetry.com/beela303" target="_blank" rel="noopener noreferrer">
-            <div class="writing-div" id="writing-div-5">
-                <p>Hello Poetry</p>
+        <a href="https://wattpad.com/beela303" target="_blank" rel="noopener noreferrer">
+            <div class="writing-div" id="writing-div-4">
+                <p>Wattpad</p>
             </div>
         </a>
     </div>

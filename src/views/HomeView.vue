@@ -249,7 +249,7 @@ export default {
                 <br>
                 I became an ambassador and a frontend and backend intern before graduation.
             </p>
-            <h3>2026</h3>
+            <!--<h3>2026</h3>
             <p>
                 [MAY]
                 <br />
@@ -264,7 +264,7 @@ export default {
                 [JULY]
                 <br />
                 Finished a one month advanced K-POP dance class by the Korean Cultural Center Nigeria.
-            </p>
+            </p>-->
         </div>
     </section>
 
@@ -283,7 +283,7 @@ export default {
             <div class="job">
                 <div class="left">
                     <h2>Software Development</h2>
-                    <p>I'm a Software Engineer with experience as a Frontend and Backend Intern at
+                    <p>I'm a Software Engineer with experience as a Frontend, Backend & Python Intern at
                         FlexiSAF Edusoft Limited.
                     </p>
                     <br />
@@ -307,7 +307,7 @@ export default {
             <div class="job">
                 <div class="left">
                     <h2>Art</h2>
-                    <p>I'm both a tradional (Pencil) and digital artist.</p>
+                    <p>I'm both a tradional and digital artist.</p>
                     <br />
                     <p>Art is a way of capturing the soul
                         seeing through mirages,
@@ -330,7 +330,7 @@ export default {
             <div class="job">
                 <div class="left">
                     <h2>Writing</h2>
-                    <p>As a Poet, Writer & Novelist, I see writing as the fundamental instrument in which the human life
+                    <p>As a Poet & Writer, I see writing as the fundamental instrument in which the human life
                         depends on.
                         <br />
                         <br />
@@ -339,14 +339,14 @@ export default {
                         <br />
                         And that is why I put my thoughts, my feels and what I do into writing.
                         <br />
-                        I regularly post poems and update my blog regularly + I'm currently working on my first fiction
+                        I regularly post poems and update my blog regularly + I'm currently working on my first
                         novel.
                     </p>
                     <br />
                     <p>Check out all my wrtitings at <router-link to="writingandpodcast">here</router-link>,
-                        poems at
-                        <a href="https://hellopoetry.com/beela303" target="_blank"
-                            rel="noopener noreferrer">hellopoetry.com/beela303</a>
+                        poems
+                        <a href="https://beela303.blogspot.com/search/label/poems/" target="_blank"
+                            rel="noopener noreferrer">here</a>
                         and my blog at
                         <a href="https://beela303.blogspot.com" target="_blank"
                             rel="noopener noreferrer">beela303.blogspot.com</a>
@@ -379,11 +379,11 @@ export default {
             <div class="job">
                 <div class="left">
                     <h2>Nursing</h2>
-                    <p>I'm a Registered Nurse and recently graduated from the College of Nursing Sciences, Gwagwalada,
+                    <p>I'm a Registered Nurse and recently graduated from the FCT College of Nursing Sciences,
                         Abuja, Nigeria.</p>
                 </div>
                 <div class="right">
-                    <img src="../assets/My pictures/67.webp" alt="My Picture" class="photo">
+                    <img src="../assets/My pictures/2026_17.jpg" alt="My Picture" class="photo">
                 </div>
             </div>
         </div>
@@ -480,10 +480,11 @@ export default {
         content: "";
 
         //background: url("../assets/My\ Art/artwork_copyright/calm_ambience.webp") no-repeat center;
-        background: url("../assets/My\ Art/artwork_copyright/seeking_through_the_abyss.webp") no-repeat center;
+        //background: url("../assets/My\ Art/artwork_copyright/seeking_through_the_abyss.webp") no-repeat center;
+        background: url("../assets/My pictures/2026_21.jpg") no-repeat center;
         //background: var(--exquisite-purple);
         background-size: cover;
-        filter: blur(10px);
+        filter: blur(5px); //10
         position: absolute;
         background-attachment: fixed;
 
