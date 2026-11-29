@@ -136,7 +136,8 @@ export default {
     <!--========================== ME =============================-->
     <div class="full">
         <section id="about-me">
-            <h2>Multifaceted Artist with a background in Science</h2>
+            <h2>Multidimensional creative who blends Art and Tech</h2>
+            <!--<h2>Multifaceted Artist with a background in Science</h2>-->
 
             <p>I believe everything can be ART and everything is ART.</p>
             <p>I use ART to capture memories, experiences, timelines and illusions,

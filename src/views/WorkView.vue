@@ -14,7 +14,7 @@
             </div>
         </a>
 
-        <a href="https://hellopoetry.com/@Beela303/" target="_blank" rel="noopener noreferrer">
+        <a href="https://beela303.blogspot.com/search/label/poems/" target="_blank" rel="noopener noreferrer">
             <div class="work" id="work-div-3">
                 <p class="sub-title">Poetry</p>
             </div>

@@ -191,13 +191,13 @@ const photos = ref([
         categories: ['Traditional Art', 'Art'],
         title: 'Woman'
     },
-    {
+    /*{
         id: 27,
         type: 'image',
         url: new URL('../assets/My Art/artwork_copyright/trad_08.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Art'],
         title: 'Woman'
-    },
+    },*/
     /*{
         id: 28,
         type: 'image',
@@ -233,7 +233,7 @@ const photos = ref([
         categories: ['Traditional Art', 'Art'],
         title: 'Man sitting'
     },
-    {
+    /*{
         id: 33,
         type: 'image',
         url: new URL('../assets/My Art/artwork_copyright/trad_14.webp', import.meta.url).href,
@@ -246,7 +246,7 @@ const photos = ref([
         url: new URL('../assets/My Art/artwork_copyright/trad_15.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Art'],
         title: 'Woman'
-    },
+    },*/
     {
         id: 35,
         type: 'image',
@@ -268,13 +268,13 @@ const photos = ref([
         categories: ['Traditional Art', 'Art'],
         title: 'Traditional art'
     },*/
-    {
+    /*{
         id: 38,
         type: 'image',
         url: new URL('../assets/My Art/artwork_copyright/trad_17.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Art'],
         title: 'Traditional art'
-    },
+    },*/
     {
         id: 39,
         type: 'image',
@@ -296,13 +296,13 @@ const photos = ref([
         categories: ['Traditional Art', 'Art'],
         title: 'Apple'
     },
-    {
+    /*{
         id: 42,
         type: 'image',
         url: new URL('../assets/My Art/artwork_copyright/trad_21.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Art'],
         title: 'Apple'
-    },
+    },*/
     {
         id: 43,
         type: 'image',
@@ -310,13 +310,13 @@ const photos = ref([
         categories: ['Traditional Art', 'Art'],
         title: 'Man'
     },
-    {
+    /*{
         id: 44,
         type: 'image',
         url: new URL('../assets/My Art/artwork_copyright/trad_23.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Art'],
         title: 'Man'
-    },
+    },*/
     {
         id: 45,
         type: 'image',
@@ -324,13 +324,13 @@ const photos = ref([
         categories: ['Traditional Art', 'Art'],
         title: 'Man'
     },
-    {
+    /*{
         id: 46,
         type: 'image',
         url: new URL('../assets/My Art/artwork_copyright/trad_25.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Art'],
         title: 'Cherries (sketch)'
-    },
+    },*/
     {
         id: 47,
         type: 'image',
