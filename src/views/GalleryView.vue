@@ -7,7 +7,7 @@ const searchQuery = ref('');
 const activePhoto = ref(null);
 const categoriesTab = ref(false)
 
-//236
+//238
 const photos = ref([
     {
         id: 1,
@@ -170,19 +170,19 @@ const photos = ref([
         categories: ['Digital Art', 'Art'],
         title: 'Lady in an illusion 2'
     },
-    {
+    /*{
         id: 24,
         type: 'image',
         url: new URL('../assets/My Art/artwork_copyright/trad_05.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Art'],
         title: 'Gown'
-    },
+    },*/
     {
         id: 25,
         type: 'image',
         url: new URL('../assets/My Art/artwork_copyright/trad_06.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Art'],
-        title: 'Woman'
+        title: 'Gown'
     },
     {
         id: 26,
@@ -254,20 +254,6 @@ const photos = ref([
         categories: ['Traditional Art', 'Art'],
         title: 'Camera on Flowers'
     },
-    /*{
-        id: 36,
-        type: 'image',
-        url: new URL('../assets/My Art/artwork_copyright/trad_16.webp', import.meta.url).href,
-        categories: ['Traditional Art', 'Art'],
-        title: 'Traditional art'
-    },
-    {
-        id: 37,
-        type: 'image',
-        url: new URL('../assets/My Art/artwork_copyright/trad_16.webp', import.meta.url).href,
-        categories: ['Traditional Art', 'Art'],
-        title: 'Traditional art'
-    },*/
     /*{
         id: 38,
         type: 'image',
@@ -624,6 +610,34 @@ const photos = ref([
         url: new URL('../assets/My Art/artwork_copyright/trad_85.webp', import.meta.url).href,
         categories: ['Traditional Art', 'Art'],
         title: "Sketches"
+    },
+    {
+        id: 36,
+        type: 'image',
+        url: new URL('../assets/images/purplish_bliss.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Art'],
+        title: 'Purplish bliss'
+    },
+    {
+        id: 37,
+        type: 'image',
+        url: new URL('../assets/images/purplish_bliss_cropped_1.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Art'],
+        title: 'Purplish bliss - (cropped)'
+    },
+    {
+        id: 88,
+        type: 'image',
+        url: new URL('../assets/images/purplish_bliss_cropped_2.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Art'],
+        title: 'Purplish bliss - (cropped)'
+    },
+    {
+        id: 89,
+        type: 'image',
+        url: new URL('../assets/images/purplish_bliss_cropped_3.webp', import.meta.url).href,
+        categories: ['Digital Art', 'Art'],
+        title: 'Purplish bliss - (cropped)'
     },
 
     // MY PICTURES
