@@ -614,28 +614,28 @@ const photos = ref([
     {
         id: 36,
         type: 'image',
-        url: new URL('../assets/images/purplish_bliss.webp', import.meta.url).href,
+        url: new URL('../assets/My Art/artwork_copyright/purplish_bliss.webp', import.meta.url).href,
         categories: ['Digital Art', 'Art'],
         title: 'Purplish bliss'
     },
     {
         id: 37,
         type: 'image',
-        url: new URL('../assets/images/purplish_bliss_cropped_1.webp', import.meta.url).href,
+        url: new URL('../assets/My Art/artwork_copyright/purplish_bliss_cropped_1.webp', import.meta.url).href,
         categories: ['Digital Art', 'Art'],
         title: 'Purplish bliss - (cropped)'
     },
     {
         id: 88,
         type: 'image',
-        url: new URL('../assets/images/purplish_bliss_cropped_2.webp', import.meta.url).href,
+        url: new URL('../assets/My Art/artwork_copyright/purplish_bliss_cropped_2.webp', import.meta.url).href,
         categories: ['Digital Art', 'Art'],
         title: 'Purplish bliss - (cropped)'
     },
     {
         id: 89,
         type: 'image',
-        url: new URL('../assets/images/purplish_bliss_cropped_3.webp', import.meta.url).href,
+        url: new URL('../assets/My Art/artwork_copyright/purplish_bliss_cropped_3.webp', import.meta.url).href,
         categories: ['Digital Art', 'Art'],
         title: 'Purplish bliss - (cropped)'
     },
