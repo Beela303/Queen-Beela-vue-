@@ -100,13 +100,13 @@ const photos = ref([
         categories: ['Digital Art', 'Art'],
         title: 'Archer in the forest'
     },
-    {
+    /*{
         id: 14,
         type: 'image',
         url: new URL('../assets/My Art/artwork_copyright/into_the_illusion_of_the_mirror.webp', import.meta.url).href,
         categories: ['Digital Art', 'Art'],
         title: 'Into the illusion of the mirror'
-    },
+    },*/
     {
         id: 15,
         type: 'image',
