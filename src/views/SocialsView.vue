@@ -129,7 +129,7 @@
             </div>
         </a>
 
-        <a href="https://linkedin.com/in/nabilaabubakar" target="_blank" rel="noopener noreferrer">
+        <a href="https://linkedin.com/in/beela303" target="_blank" rel="noopener noreferrer">
             <div>
                 <i class="fa-brands fa-linkedin-in"></i>
                 <!--<p>Linkedin</p>-->
