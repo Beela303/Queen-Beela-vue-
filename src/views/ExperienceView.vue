@@ -59,7 +59,7 @@ const experiences = ref([
         role: 'Writer (Collab)',
         company: 'Cavic Festival',
         dates: 'Nov 2026',
-        description: 'Wrote the second and third draft of the poem for an exhibition',
+        description: 'Poetry and Script development',
         category: 'Writing',
         icon: 'fa-pen',
         tags: ['Poetry', 'Writing']
